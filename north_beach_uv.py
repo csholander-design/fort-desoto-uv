@@ -67,7 +67,7 @@ def get_forecast() -> dict:
             error = exc
             retry_after = retry_after_seconds(exc.headers.get("Retry-After") if exc.headers else None)
             # Open-Meteo may return JSON with a useful rate-limit explanation.
-            detail = exc.read(512).decode("utf-8", errors="replace").strip().replace("\\n", " ")
+            detail = (exc.read(512) if exc.fp else b"").decode("utf-8", errors="replace").strip().replace("\n", " ")
             if detail:
                 print(f"Open-Meteo HTTP {exc.code} response: {detail[:400]}", flush=True)
             if exc.code == 429:
@@ -87,6 +87,7 @@ def get_forecast() -> dict:
         print(f"Open-Meteo attempt {attempt}/3 failed: {error}; retrying in {delay}s", flush=True)
         time.sleep(delay)
     raise RuntimeError("Open-Meteo request failed")
+
 
 def time_label(hour: int) -> str:
     return datetime(2000, 1, 1, hour).strftime("%-I %p") if hour else "12 AM"
