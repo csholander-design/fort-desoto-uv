@@ -9,6 +9,7 @@ import argparse
 import html
 import json
 import time
+from email.utils import parsedate_to_datetime
 from urllib.error import HTTPError, URLError
 from datetime import datetime, timedelta
 from pathlib import Path
@@ -36,27 +37,56 @@ def api_url() -> str:
     return f"{API_BASE}?{urlencode(params)}"
 
 
+def retry_after_seconds(header: str | None) -> int | None:
+    """Convert Retry-After seconds or HTTP-date to a nonnegative delay."""
+    if not header:
+        return None
+    try:
+        return max(0, int(header.strip()))
+    except ValueError:
+        try:
+            from datetime import timezone
+            target = parsedate_to_datetime(header)
+            if target.tzinfo is None:
+                target = target.replace(tzinfo=timezone.utc)
+            return max(0, int((target - datetime.now(timezone.utc)).total_seconds()) + 1)
+        except (TypeError, ValueError, OverflowError):
+            return None
+
+
 def get_forecast() -> dict:
-    """Retry transient network failures without masking permanent API errors."""
+    """Retry temporary failures; respect server backoff and never publish stale data."""
     request = Request(api_url(), headers={"User-Agent": "NorthBeachUVPlanner/1.0", "Accept": "application/json"})
     for attempt in range(1, 4):
         try:
             with urlopen(request, timeout=25) as response:
                 return json.load(response)
         except HTTPError as exc:
-            # Only rate limits and server errors are likely to resolve on retry.
             if exc.code != 429 and not 500 <= exc.code < 600:
                 raise
             error = exc
+            retry_after = retry_after_seconds(exc.headers.get("Retry-After") if exc.headers else None)
+            # Open-Meteo may return JSON with a useful rate-limit explanation.
+            detail = exc.read(512).decode("utf-8", errors="replace").strip().replace("\\n", " ")
+            if detail:
+                print(f"Open-Meteo HTTP {exc.code} response: {detail[:400]}", flush=True)
+            if exc.code == 429:
+                delay = max(60 * (2 ** (attempt - 1)), retry_after or 0)
+            else:
+                delay = max(5 * attempt, retry_after or 0)
         except (URLError, TimeoutError) as exc:
             error = exc
+            delay = 5 * attempt
         if attempt == 3:
+            print(f"Open-Meteo failed after {attempt} attempts; no UV data will be published.", flush=True)
             raise error
-        delay = 5 * attempt
+        # Avoid blocking a runner indefinitely if the provider requests a long delay.
+        if delay > 300:
+            print(f"Open-Meteo requested {delay}s backoff; exceeds the 300s retry budget. Failing without publishing.", flush=True)
+            raise error
         print(f"Open-Meteo attempt {attempt}/3 failed: {error}; retrying in {delay}s", flush=True)
         time.sleep(delay)
     raise RuntimeError("Open-Meteo request failed")
-
 
 def time_label(hour: int) -> str:
     return datetime(2000, 1, 1, hour).strftime("%-I %p") if hour else "12 AM"
