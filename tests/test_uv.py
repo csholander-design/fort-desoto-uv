@@ -1,7 +1,8 @@
 import unittest
+from io import BytesIO
 from unittest.mock import patch, MagicMock
 from urllib.error import URLError, HTTPError
-from north_beach_uv import find_morning_crossing, find_evening_safe, summarize_day, get_forecast
+from north_beach_uv import find_morning_crossing, find_evening_safe, summarize_day, get_forecast, retry_after_seconds
 
 class UVPlannerTests(unittest.TestCase):
     def test_morning_crossing(self):
@@ -76,6 +77,45 @@ class UVPlannerTests(unittest.TestCase):
             get_forecast()
         self.assertEqual(mock_open.call_count, 3)
         self.assertEqual([call.args[0] for call in mock_sleep.call_args_list], [5, 10])
+
+
+    @patch("north_beach_uv.time.sleep")
+    @patch("north_beach_uv.urlopen")
+    def test_429_retries_with_exponential_backoff_and_recovers(self, mock_open, mock_sleep):
+        response = MagicMock()
+        response.__enter__.return_value = response
+        response.read.return_value = b'{"timezone":"America/New_York"}'
+        def rate_limited():
+            return HTTPError("https://example.com", 429, "Too Many Requests", {}, BytesIO(b'{"reason":"rate limited"}'))
+        mock_open.side_effect = [rate_limited(), rate_limited(), response]
+        self.assertEqual(get_forecast()["timezone"], "America/New_York")
+        self.assertEqual([c.args[0] for c in mock_sleep.call_args_list], [60, 120])
+
+    @patch("north_beach_uv.time.sleep")
+    @patch("north_beach_uv.urlopen")
+    def test_429_respects_retry_after(self, mock_open, mock_sleep):
+        response = MagicMock()
+        response.__enter__.return_value = response
+        response.read.return_value = b'{"timezone":"America/New_York"}'
+        error = HTTPError("https://example.com", 429, "Too Many Requests", {"Retry-After": "90"}, BytesIO(b''))
+        mock_open.side_effect = [error, response]
+        get_forecast()
+        mock_sleep.assert_called_once_with(90)
+
+    @patch("north_beach_uv.time.sleep")
+    @patch("north_beach_uv.urlopen")
+    def test_429_rejects_excessive_retry_delay(self, mock_open, mock_sleep):
+        error = HTTPError("https://example.com", 429, "Too Many Requests", {"Retry-After": "3600"}, BytesIO(b''))
+        mock_open.side_effect = error
+        with self.assertRaises(HTTPError):
+            get_forecast()
+        mock_open.assert_called_once()
+        mock_sleep.assert_not_called()
+
+    def test_retry_after_invalid_or_seconds(self):
+        self.assertEqual(retry_after_seconds("90"), 90)
+        self.assertIsNone(retry_after_seconds("not a date"))
+        self.assertIsNone(retry_after_seconds(None))
 
 if __name__ == "__main__":
     unittest.main()
