@@ -1,49 +1,28 @@
 FORT DE SOTO NORTH BEACH — HOURLY UV FORECAST
-Generated (Eastern): 2026-12-21 02:49 PM EST
+Generated (Eastern): 2026-12-22 12:34 PM EST
 Data source: https://api.open-meteo.com/v1/forecast?latitude=27.643&longitude=-82.742&hourly=uv_index%2Cuv_index_clear_sky&daily=sunrise%2Csunset&timezone=America%2FNew_York&forecast_days=4
 Requested coordinates: 27.643, -82.742; forecast grid: 27.675615, -82.738884
 Forecasts, not real-time measurements. UV <4 is a personal planning preference, not a safety guarantee.
 Use these values only if this report was updated recently; otherwise flag it as STALE.
 
-2026-12-21: expected max UV 2.4; clear-sky max 4.75
- Morning: Expected UV forecast stays below 4 throughout the day.
- Suggested departure: For extra caution if clouds clear, aim to leave by 10:30 AM–10:45 AM.
- Clear-sky UV-4 interval: 11 AM–12 PM.
- Evening: Expected UV remains below 4; check clear-sky hourly readings.
- Clear-sky UV ≤3 by: 4 PM.
- Sunrise: 2026-12-21T07:17; Sunset: 2026-12-21T17:40.
- Hourly Eastern time — expected UV / clear-sky UV:
-  8 AM: 0.05 / 0.10
-  9 AM: 0.25 / 0.95
-  10 AM: 0.75 / 2.25
-  11 AM: 2.00 / 3.50
-  12 PM: 1.70 / 4.40
-  1 PM: 1.85 / 4.75
-  2 PM: 2.40 / 4.40
-  3 PM: 1.90 / 3.50
-  4 PM: 1.50 / 2.20
-  5 PM: 0.20 / 0.90
-  6 PM: 0.00 / 0.10
-  7 PM: 0.00 / 0.00
-
-2026-12-22: expected max UV 4.0; clear-sky max 4.75
+2026-12-22: expected max UV 4.7; clear-sky max 4.75
  Morning: UV first reaches 4 during 11 AM–12 PM.
  Suggested departure: Aim to leave by 10:30 AM–10:45 AM.
  Clear-sky UV-4 interval: 11 AM–12 PM.
- Evening: UV is 3 or below by 2 PM.
+ Evening: UV is 3 or below by 3 PM.
  Clear-sky UV ≤3 by: 4 PM.
  Sunrise: 2026-12-22T07:17; Sunset: 2026-12-22T17:41.
  Hourly Eastern time — expected UV / clear-sky UV:
-  8 AM: 0.00 / 0.10
-  9 AM: 0.50 / 0.95
-  10 AM: 0.90 / 2.25
-  11 AM: 3.10 / 3.50
-  12 PM: 4.00 / 4.40
-  1 PM: 3.55 / 4.75
-  2 PM: 1.15 / 4.40
-  3 PM: 0.85 / 3.50
-  4 PM: 1.05 / 2.25
-  5 PM: 0.70 / 0.95
+  8 AM: 0.05 / 0.10
+  9 AM: 0.60 / 0.95
+  10 AM: 2.25 / 2.25
+  11 AM: 3.50 / 3.50
+  12 PM: 4.25 / 4.45
+  1 PM: 4.70 / 4.75
+  2 PM: 4.05 / 4.40
+  3 PM: 2.60 / 3.50
+  4 PM: 1.10 / 2.25
+  5 PM: 0.80 / 0.95
   6 PM: 0.10 / 0.10
   7 PM: 0.00 / 0.00
 
@@ -59,33 +38,54 @@ Use these values only if this report was updated recently; otherwise flag it as 
   9 AM: 0.95 / 0.95
   10 AM: 2.25 / 2.25
   11 AM: 3.55 / 3.55
-  12 PM: 4.45 / 4.45
+  12 PM: 4.50 / 4.50
   1 PM: 4.80 / 4.80
-  2 PM: 4.45 / 4.45
-  3 PM: 3.55 / 3.55
-  4 PM: 2.25 / 2.25
-  5 PM: 0.50 / 0.95
-  6 PM: 0.05 / 0.10
+  2 PM: 4.50 / 4.50
+  3 PM: 3.60 / 3.60
+  4 PM: 2.20 / 2.30
+  5 PM: 0.95 / 0.95
+  6 PM: 0.10 / 0.10
   7 PM: 0.00 / 0.00
 
-2026-12-24: expected max UV 4.4; clear-sky max 4.8
- Morning: UV first reaches 4 during 11 AM–12 PM.
- Suggested departure: Aim to leave by 10:30 AM–10:45 AM.
+2026-12-24: expected max UV 4.85; clear-sky max 4.85
+ Morning: UV first reaches 4 during 12 PM–1 PM.
+ Suggested departure: Aim to leave by 11:30 AM–11:45 AM.
  Clear-sky UV-4 interval: 11 AM–12 PM.
- Evening: UV is 3 or below by 2 PM.
+ Evening: UV is 3 or below by 4 PM.
  Clear-sky UV ≤3 by: 4 PM.
  Sunrise: 2026-12-24T07:18; Sunset: 2026-12-24T17:42.
  Hourly Eastern time — expected UV / clear-sky UV:
   8 AM: 0.10 / 0.10
+  9 AM: 0.65 / 0.95
+  10 AM: 1.45 / 2.25
+  11 AM: 2.80 / 3.55
+  12 PM: 3.55 / 4.50
+  1 PM: 4.85 / 4.85
+  2 PM: 4.50 / 4.50
+  3 PM: 3.50 / 3.60
+  4 PM: 1.20 / 2.25
+  5 PM: 0.10 / 0.95
+  6 PM: 0.00 / 0.10
+  7 PM: 0.00 / 0.00
+
+2026-12-25: expected max UV 3.95; clear-sky max 4.8
+ Morning: Expected UV forecast stays below 4 throughout the day.
+ Suggested departure: For extra caution if clouds clear, aim to leave by 10:30 AM–10:45 AM.
+ Clear-sky UV-4 interval: 11 AM–12 PM.
+ Evening: Expected UV remains below 4; check clear-sky hourly readings.
+ Clear-sky UV ≤3 by: 4 PM.
+ Sunrise: 2026-12-25T07:19; Sunset: 2026-12-25T17:43.
+ Hourly Eastern time — expected UV / clear-sky UV:
+  8 AM: 0.10 / 0.10
   9 AM: 0.90 / 0.95
-  10 AM: 2.15 / 2.25
-  11 AM: 3.40 / 3.55
-  12 PM: 4.40 / 4.50
-  1 PM: 4.05 / 4.80
-  2 PM: 1.45 / 4.45
-  3 PM: 0.30 / 3.50
-  4 PM: 0.20 / 2.25
-  5 PM: 0.15 / 0.95
-  6 PM: 0.05 / 0.10
+  10 AM: 2.05 / 2.25
+  11 AM: 3.25 / 3.55
+  12 PM: 3.95 / 4.50
+  1 PM: 3.95 / 4.80
+  2 PM: 3.55 / 4.50
+  3 PM: 2.70 / 3.60
+  4 PM: 1.70 / 2.30
+  5 PM: 0.80 / 1.00
+  6 PM: 0.10 / 0.10
   7 PM: 0.00 / 0.00
 
