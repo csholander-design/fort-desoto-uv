@@ -1,30 +1,9 @@
 FORT DE SOTO NORTH BEACH — HOURLY UV FORECAST
-Generated (Eastern): 2026-12-23 12:20 PM EST
+Generated (Eastern): 2026-12-24 12:16 PM EST
 Data source: https://api.open-meteo.com/v1/forecast?latitude=27.643&longitude=-82.742&hourly=uv_index%2Cuv_index_clear_sky&daily=sunrise%2Csunset&timezone=America%2FNew_York&forecast_days=4
 Requested coordinates: 27.643, -82.742; forecast grid: 27.675615, -82.738884
 Forecasts, not real-time measurements. UV <4 is a personal planning preference, not a safety guarantee.
 Use these values only if this report was updated recently; otherwise flag it as STALE.
-
-2026-12-23: expected max UV 4.8; clear-sky max 4.8
- Morning: UV first reaches 4 during 11 AM–12 PM.
- Suggested departure: Aim to leave by 10:30 AM–10:45 AM.
- Clear-sky UV-4 interval: 11 AM–12 PM.
- Evening: UV is 3 or below by 4 PM.
- Clear-sky UV ≤3 by: 4 PM.
- Sunrise: 2026-12-23T07:18; Sunset: 2026-12-23T17:41.
- Hourly Eastern time — expected UV / clear-sky UV:
-  8 AM: 0.10 / 0.10
-  9 AM: 0.95 / 0.95
-  10 AM: 2.25 / 2.25
-  11 AM: 3.55 / 3.55
-  12 PM: 4.50 / 4.50
-  1 PM: 4.80 / 4.80
-  2 PM: 4.50 / 4.50
-  3 PM: 3.60 / 3.60
-  4 PM: 2.30 / 2.30
-  5 PM: 0.95 / 0.95
-  6 PM: 0.10 / 0.10
-  7 PM: 0.00 / 0.00
 
 2026-12-24: expected max UV 4.85; clear-sky max 4.85
  Morning: UV first reaches 4 during 11 AM–12 PM.
@@ -40,14 +19,14 @@ Use these values only if this report was updated recently; otherwise flag it as 
   11 AM: 3.60 / 3.60
   12 PM: 4.50 / 4.50
   1 PM: 4.85 / 4.85
-  2 PM: 4.45 / 4.50
-  3 PM: 3.55 / 3.60
-  4 PM: 1.30 / 2.25
-  5 PM: 0.15 / 0.95
+  2 PM: 4.45 / 4.55
+  3 PM: 3.25 / 3.60
+  4 PM: 0.75 / 2.25
+  5 PM: 0.10 / 0.95
   6 PM: 0.00 / 0.10
   7 PM: 0.00 / 0.00
 
-2026-12-25: expected max UV 3.5; clear-sky max 4.8
+2026-12-25: expected max UV 3.65; clear-sky max 4.8
  Morning: Expected UV forecast stays below 4 throughout the day.
  Suggested departure: For extra caution if clouds clear, aim to leave by 10:30 AM–10:45 AM.
  Clear-sky UV-4 interval: 11 AM–12 PM.
@@ -57,18 +36,18 @@ Use these values only if this report was updated recently; otherwise flag it as 
  Hourly Eastern time — expected UV / clear-sky UV:
   8 AM: 0.10 / 0.10
   9 AM: 0.80 / 0.95
-  10 AM: 1.95 / 2.25
-  11 AM: 2.70 / 3.55
-  12 PM: 3.50 / 4.50
-  1 PM: 3.40 / 4.80
-  2 PM: 3.00 / 4.50
-  3 PM: 2.75 / 3.60
-  4 PM: 1.90 / 2.30
-  5 PM: 0.75 / 1.00
+  10 AM: 1.90 / 2.25
+  11 AM: 2.65 / 3.55
+  12 PM: 3.65 / 4.45
+  1 PM: 2.75 / 4.80
+  2 PM: 2.70 / 4.50
+  3 PM: 2.40 / 3.60
+  4 PM: 1.45 / 2.30
+  5 PM: 0.65 / 1.00
   6 PM: 0.10 / 0.10
   7 PM: 0.00 / 0.00
 
-2026-12-26: expected max UV 4.8; clear-sky max 4.8
+2026-12-26: expected max UV 4.6; clear-sky max 4.8
  Morning: UV first reaches 4 during 11 AM–12 PM.
  Suggested departure: Aim to leave by 10:30 AM–10:45 AM.
  Clear-sky UV-4 interval: 11 AM–12 PM.
@@ -80,12 +59,33 @@ Use these values only if this report was updated recently; otherwise flag it as 
   9 AM: 0.90 / 0.90
   10 AM: 2.25 / 2.25
   11 AM: 3.50 / 3.50
+  12 PM: 4.35 / 4.45
+  1 PM: 4.60 / 4.80
+  2 PM: 3.50 / 4.50
+  3 PM: 3.40 / 3.60
+  4 PM: 2.25 / 2.30
+  5 PM: 1.00 / 1.00
+  6 PM: 0.10 / 0.10
+  7 PM: 0.00 / 0.00
+
+2026-12-27: expected max UV 4.8; clear-sky max 4.8
+ Morning: UV first reaches 4 during 11 AM–12 PM.
+ Suggested departure: Aim to leave by 10:30 AM–10:45 AM.
+ Clear-sky UV-4 interval: 11 AM–12 PM.
+ Evening: UV is 3 or below by 4 PM.
+ Clear-sky UV ≤3 by: 4 PM.
+ Sunrise: 2026-12-27T07:20; Sunset: 2026-12-27T17:44.
+ Hourly Eastern time — expected UV / clear-sky UV:
+  8 AM: 0.05 / 0.10
+  9 AM: 0.75 / 0.90
+  10 AM: 2.20 / 2.20
+  11 AM: 3.50 / 3.50
   12 PM: 4.45 / 4.45
   1 PM: 4.80 / 4.80
   2 PM: 4.50 / 4.50
   3 PM: 3.60 / 3.60
-  4 PM: 2.20 / 2.30
+  4 PM: 2.35 / 2.35
   5 PM: 1.00 / 1.00
-  6 PM: 0.10 / 0.10
+  6 PM: 0.15 / 0.15
   7 PM: 0.00 / 0.00
 
