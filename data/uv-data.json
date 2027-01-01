@@ -1,5 +1,5 @@
 {
-  "generated_et": "2026-12-31 12:55 PM EST",
+  "generated_et": "2027-01-01 01:14 PM EST",
   "source": "https://api.open-meteo.com/v1/forecast?latitude=27.643&longitude=-82.742&hourly=uv_index%2Cuv_index_clear_sky&daily=sunrise%2Csunset&timezone=America%2FNew_York&forecast_days=4",
   "requested_coordinates": [
     27.643,
@@ -11,11 +11,11 @@
   ],
   "days": [
     {
-      "date": "2026-12-31",
-      "daily_max": 4.75,
-      "daily_clear_sky_max": 4.75,
-      "sunrise": "2026-12-31T07:21",
-      "sunset": "2026-12-31T17:46",
+      "date": "2027-01-01",
+      "daily_max": 4.8,
+      "daily_clear_sky_max": 4.8,
+      "sunrise": "2027-01-01T07:21",
+      "sunset": "2027-01-01T17:47",
       "morning_uv4_interval": "11 AM\u201312 PM",
       "morning_uv4_clear_sky_interval": "11 AM\u201312 PM",
       "morning_summary": "UV first reaches 4 during 11 AM\u201312 PM",
@@ -48,82 +48,6 @@
           "hour": 12,
           "uv": 4.4,
           "clear": 4.4
-        },
-        {
-          "hour": 13,
-          "uv": 4.75,
-          "clear": 4.75
-        },
-        {
-          "hour": 14,
-          "uv": 4.5,
-          "clear": 4.5
-        },
-        {
-          "hour": 15,
-          "uv": 3.6,
-          "clear": 3.6
-        },
-        {
-          "hour": 16,
-          "uv": 2.35,
-          "clear": 2.35
-        },
-        {
-          "hour": 17,
-          "uv": 1.05,
-          "clear": 1.05
-        },
-        {
-          "hour": 18,
-          "uv": 0.15,
-          "clear": 0.15
-        },
-        {
-          "hour": 19,
-          "uv": 0.0,
-          "clear": 0.0
-        }
-      ]
-    },
-    {
-      "date": "2027-01-01",
-      "daily_max": 4.8,
-      "daily_clear_sky_max": 4.8,
-      "sunrise": "2027-01-01T07:21",
-      "sunset": "2027-01-01T17:47",
-      "morning_uv4_interval": "11 AM\u201312 PM",
-      "morning_uv4_clear_sky_interval": "11 AM\u201312 PM",
-      "morning_summary": "UV first reaches 4 during 11 AM\u201312 PM",
-      "suggested_departure": "Aim to leave by 10:30 AM\u201310:45 AM",
-      "evening_first_uv3_hour": "4 PM",
-      "evening_first_clear_sky_uv3_hour": "4 PM",
-      "evening_summary": "UV is 3 or below by 4 PM",
-      "hourly": [
-        {
-          "hour": 8,
-          "uv": 0.1,
-          "clear": 0.1
-        },
-        {
-          "hour": 9,
-          "uv": 0.9,
-          "clear": 0.9
-        },
-        {
-          "hour": 10,
-          "uv": 2.2,
-          "clear": 2.2
-        },
-        {
-          "hour": 11,
-          "uv": 3.5,
-          "clear": 3.5
-        },
-        {
-          "hour": 12,
-          "uv": 4.45,
-          "clear": 4.45
         },
         {
           "hour": 13,
@@ -289,13 +213,89 @@
         },
         {
           "hour": 15,
+          "uv": 3.8,
+          "clear": 3.8
+        },
+        {
+          "hour": 16,
+          "uv": 2.5,
+          "clear": 2.5
+        },
+        {
+          "hour": 17,
+          "uv": 1.1,
+          "clear": 1.1
+        },
+        {
+          "hour": 18,
+          "uv": 0.15,
+          "clear": 0.15
+        },
+        {
+          "hour": 19,
+          "uv": 0.0,
+          "clear": 0.0
+        }
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "daily_max": 4.75,
+      "daily_clear_sky_max": 4.9,
+      "sunrise": "2027-01-04T07:22",
+      "sunset": "2027-01-04T17:49",
+      "morning_uv4_interval": "11 AM\u201312 PM",
+      "morning_uv4_clear_sky_interval": "11 AM\u201312 PM",
+      "morning_summary": "UV first reaches 4 during 11 AM\u201312 PM",
+      "suggested_departure": "Aim to leave by 10:30 AM\u201310:45 AM",
+      "evening_first_uv3_hour": "4 PM",
+      "evening_first_clear_sky_uv3_hour": "4 PM",
+      "evening_summary": "UV is 3 or below by 4 PM",
+      "hourly": [
+        {
+          "hour": 8,
+          "uv": 0.1,
+          "clear": 0.1
+        },
+        {
+          "hour": 9,
+          "uv": 0.8,
+          "clear": 0.9
+        },
+        {
+          "hour": 10,
+          "uv": 1.85,
+          "clear": 2.2
+        },
+        {
+          "hour": 11,
+          "uv": 3.45,
+          "clear": 3.55
+        },
+        {
+          "hour": 12,
+          "uv": 4.35,
+          "clear": 4.5
+        },
+        {
+          "hour": 13,
+          "uv": 4.75,
+          "clear": 4.9
+        },
+        {
+          "hour": 14,
+          "uv": 4.6,
+          "clear": 4.65
+        },
+        {
+          "hour": 15,
           "uv": 3.75,
           "clear": 3.75
         },
         {
           "hour": 16,
-          "uv": 2.45,
-          "clear": 2.45
+          "uv": 2.5,
+          "clear": 2.5
         },
         {
           "hour": 17,
